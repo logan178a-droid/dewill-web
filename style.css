@@ -45,3 +45,5 @@ th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom
 th { color: var(--muted); font-weight: 600; }
 footer { border-top: 1px solid var(--line); padding-top: 16px; padding-bottom: 32px; color: var(--muted); font-size: 14px; }
 footer a { color: var(--muted); }
+
+code { font-size: 0.85em; overflow-wrap: anywhere; word-break: break-word; }

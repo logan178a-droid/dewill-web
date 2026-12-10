@@ -74,13 +74,24 @@
 <p>If you follow DeWill's guide to block adult sites, you set Android's own Private DNS to Cloudflare for Families. Your phone then asks Cloudflare, not DeWill, for website addresses, under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>. You can switch it off in your phone's settings at any time.</p>
 
 <h2>Permissions, and why</h2>
+<p>This is the complete list of permissions in the DeWill app (version 1.3.0), exactly as Android shows them. Most are switched on only when you turn on the feature that needs them.</p>
 <ul>
-  <li><strong>Notifications:</strong> reminders and nudges you choose.</li>
-  <li><strong>Usage access, display over other apps, and a foreground service:</strong> only if you turn on Focus guard. They let DeWill notice when you open an app you chose to limit and show a short pause.</li>
-  <li><strong>Fingerprint or screen lock:</strong> only if you turn on the app lock. DeWill never sees your fingerprint.</li>
-  <li><strong>Internet:</strong> sign-in, backup, the Devils and purchases.</li>
+  <li><code>android.permission.POST_NOTIFICATIONS</code>: reminders and nudges you choose. Android asks you first.</li>
+  <li><code>android.permission.RECEIVE_BOOT_COMPLETED</code>: puts your reminders back after the phone restarts.</li>
+  <li><code>android.permission.VIBRATE</code>: small vibrations when you tap and for reminders.</li>
+  <li><code>android.permission.WAKE_LOCK</code>: lets a reminder arrive while the phone is asleep.</li>
+  <li><code>com.google.android.c2dm.permission.RECEIVE</code>: part of Android's notification system, included with the notification tools DeWill uses. DeWill does not send messages to your phone from a server.</li>
+  <li><code>android.permission.PACKAGE_USAGE_STATS</code> (usage access), <code>android.permission.SYSTEM_ALERT_WINDOW</code> (display over other apps), <code>android.permission.FOREGROUND_SERVICE</code> and <code>android.permission.FOREGROUND_SERVICE_SPECIAL_USE</code>: only if you turn on Focus guard. They let DeWill notice when you open an app you chose to limit and show a short pause. Android asks you to allow usage access and display over other apps yourself.</li>
+  <li><code>android.permission.USE_BIOMETRIC</code> and <code>android.permission.USE_FINGERPRINT</code>: only if you turn on the app lock. Your phone checks your fingerprint or screen lock; DeWill never sees it.</li>
+  <li><code>android.permission.DETECT_SCREEN_CAPTURE</code>: comes with the screen-privacy tool DeWill uses to hide its screens from screenshots when the app lock is on. DeWill does not record when you take screenshots.</li>
+  <li><code>android.permission.INTERNET</code>: sign-in, backup, the Devils and purchases.</li>
+  <li><code>android.permission.ACCESS_NETWORK_STATE</code> and <code>android.permission.ACCESS_WIFI_STATE</code>: check whether you are online before a backup or sign-in. DeWill does not read Wi-Fi names or your location.</li>
+  <li><code>com.android.vending.BILLING</code>: buying DeWill Pro through Google Play.</li>
+  <li><code>com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE</code>: included with Google Play's own libraries in the app. DeWill does not use it to track where you came from.</li>
+  <li><code>app.dewill.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>: an internal Android safety setting that keeps DeWill's own messages inside DeWill. It gives access to nothing.</li>
+  <li>App icon badge (a small number on DeWill's icon, on phones that support it). Each phone brand has its own name for this, so the app lists all of them: <code>android.permission.READ_APP_BADGE</code>, <code>com.anddoes.launcher.permission.UPDATE_COUNT</code>, <code>com.htc.launcher.permission.READ_SETTINGS</code>, <code>com.htc.launcher.permission.UPDATE_SHORTCUT</code>, <code>com.huawei.android.launcher.permission.CHANGE_BADGE</code>, <code>com.huawei.android.launcher.permission.READ_SETTINGS</code>, <code>com.huawei.android.launcher.permission.WRITE_SETTINGS</code>, <code>com.majeur.launcher.permission.UPDATE_BADGE</code>, <code>com.oppo.launcher.permission.READ_SETTINGS</code>, <code>com.oppo.launcher.permission.WRITE_SETTINGS</code>, <code>com.sec.android.provider.badge.permission.READ</code>, <code>com.sec.android.provider.badge.permission.WRITE</code>, <code>com.sonyericsson.home.permission.BROADCAST_BADGE</code>, <code>com.sonymobile.home.permission.PROVIDER_INSERT_BADGE</code>, <code>me.everything.badger.permission.BADGE_COUNT_READ</code>, <code>me.everything.badger.permission.BADGE_COUNT_WRITE</code>.</li>
 </ul>
-<p>DeWill does not use your camera or microphone. A profile photo is chosen with Android's own photo picker, which gives DeWill only the one photo you pick.</p>
+<p>DeWill does not use your camera, microphone, location, contacts or files. A profile photo is chosen with Android's own photo picker, which gives DeWill only the one photo you pick.</p>
 
 <h2>Who helps us run DeWill</h2>
 <ul>
