@@ -54,16 +54,18 @@
 </table>
 <p>Your habits, check-ins, slips, urges and notes are never on our server.</p>
 
-<h3>Your backup</h3>
+<h3>Your backup, in plain words</h3>
 <ul>
-  <li>The backup is locked on your phone (AES-256-GCM) before it leaves the phone.</li>
-  <li>The locked file is saved in your own Google Drive, in a hidden app folder only DeWill can use. We never receive the file.</li>
-  <li>The key that unlocks it is kept with your account on our server. Neither half opens anything alone.</li>
-  <li>To be honest about the limit: this is not end-to-end encryption against DeWill itself. Someone who had both your Google account and your DeWill account could open it.</li>
+  <li>Before a backup leaves your phone, DeWill locks it with a long random key made on your phone (AES-256-GCM).</li>
+  <li>The locked file goes to your own Google Drive, into a hidden folder that only DeWill can use. We never receive the file.</li>
+  <li>The key is stored with your account on our server, so that you can open your backup on a new phone after you sign in.</li>
+  <li>Google has the locked file but not the key. We have the key but not the file. Both are needed to open it.</li>
+  <li>The honest limit: because we keep the key, this is not "only you can ever read it" encryption. Someone who got into both your Google account and our server could open your backup.</li>
+  <li>If you delete your account, the key is deleted too. Any backup file left in your Drive can then never be opened again.</li>
 </ul>
 
 <h2>The Devils (the community)</h2>
-<p>If you join, we keep your Devils name, your groups, your posts and replies, "strength" you give, people you block, and reports you make or receive. Other members (all 18 or older) can read your posts and replies in the app. Moderators can read reports. Posts are text only, with no photos, links or private messages. You can delete a post, leave the Devils, or delete your account at any time; that deletes your Devils data. The moderators' log keeps only the Devils name after an account is deleted.</p>
+<p>If you join, we keep your Devils name, your groups, your posts and replies, "strength" you give, people you block, and reports you make or receive. Other members (all 18 or older) can read your posts and replies in the app. Moderators can read reports. Posts are text only, with no photos, links or private messages. You can delete a post, leave the Devils, or delete your account at any time; that deletes your Devils data. If a moderator acted on something you posted, the moderators' log keeps your made-up Devils name, never your email or account.</p>
 
 <h2>DeWill Pro purchases</h2>
 <p>The free month is counted inside the app; no card is needed. If you buy Pro, Google Play takes the payment. We never see your card or UPI details. RevenueCat, our purchase service, keeps the purchase record and a random id (not your email) so the app knows if Pro is on.</p>
@@ -76,9 +78,9 @@
   <li><strong>Notifications:</strong> reminders and nudges you choose.</li>
   <li><strong>Usage access, display over other apps, and a foreground service:</strong> only if you turn on Focus guard. They let DeWill notice when you open an app you chose to limit and show a short pause.</li>
   <li><strong>Fingerprint or screen lock:</strong> only if you turn on the app lock. DeWill never sees your fingerprint.</li>
-  <li><strong>Camera:</strong> only if you take a profile photo. The photo stays on your phone.</li>
   <li><strong>Internet:</strong> sign-in, backup, the Devils and purchases.</li>
 </ul>
+<p>DeWill does not use your camera or microphone. A profile photo is chosen with Android's own photo picker, which gives DeWill only the one photo you pick.</p>
 
 <h2>Who helps us run DeWill</h2>
 <ul>
@@ -90,7 +92,15 @@
 <p>We do not sell data, share it for advertising, or use analytics or advertising ids.</p>
 
 <h2>How long we keep it</h2>
-<p>Account data is kept until you delete your account. Devils posts are kept until you delete them, leave the Devils, or delete your account. Our server provider keeps short security logs that clear within days. See <a href="delete-account.html">Delete your account</a>.</p>
+<ul>
+  <li><strong>Account data:</strong> until you delete your account. Deleting in the app removes it at once.</li>
+  <li><strong>Devils posts and replies:</strong> until you delete them, leave the Devils, or delete your account.</li>
+  <li><strong>Reports you made or received, and blocks:</strong> deleted with your account, or when you leave the Devils.</li>
+  <li><strong>Moderators' log:</strong> when a moderator acts (for example removes a post), the log records the action, the reason, the time and the Devils name involved. It is not deleted automatically yet. We will set a fixed time limit before DeWill's public launch and state it here.</li>
+  <li><strong>Server logs:</strong> our server provider, Supabase, keeps technical request logs for up to 7 days.</li>
+  <li><strong>Server backups:</strong> Supabase may keep daily copies of the database for up to 7 days. So for up to 7 days after you delete your account, a copy can still exist in those backups. After that it is gone.</li>
+</ul>
+<p>See <a href="delete-account.html">Delete your account</a>.</p>
 
 <h2>Your choices and rights</h2>
 <ul>
