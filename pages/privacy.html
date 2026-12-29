@@ -45,7 +45,9 @@
 </ul>
 
 <h2>The Devils (the community)</h2>
-<p>If you join, we keep your Devils name, your groups, your posts and replies, "strength" you give, people you block, and reports you make or receive. Other members (all 18 or older) can read your posts and replies in the app. Moderators can read reports. A post can have one photo: it is seen only by you and our moderators until a moderator approves it, then by members of the 18+ space. Before a photo is sent, your phone removes its location, time, phone model and other hidden details. There are no links or private messages. You can delete a post, leave the Devils, or delete your account at any time; that deletes your Devils data. If a moderator acted on something you posted, the moderators' log keeps your made-up Devils name, never your email or account.</p>
+<p>If you join, we keep your Devils name, your groups, your posts and replies, "strength" you give, people you block, and reports you make or receive. Other members (all 18 or older) can read your posts and replies in the app. Moderators can read reports. A post can have one photo: it is seen only by you and our moderators until a moderator approves it, then by members of the 18+ space. Before a photo is sent, your phone removes its location, time, phone model and other hidden details. There are no links or private messages. You can delete a post, leave the Devils, or delete your account at any time; that deletes your Devils data, with two exceptions for safety. If something you wrote was reported, only our moderators can still read its words until they close the report, and after you delete your account there is no name with it. If you were banned, we keep a scrambled code, as explained below. If a moderator acted on something you posted, the moderators' log keeps your made-up Devils name, never your email or account.</p>
+
+<p><strong>If someone is banned from the Devils:</strong> so that they can't come back by deleting their account and signing in again, our server keeps a scrambled, one-way code made from Google's number for that account and a secret that only our server has. The code holds no name, email or account id, can't be turned back into one, and is used only to recognise a banned account that joins the Devils again. It stays after the account is deleted, and is deleted if the ban is undone. The rest of DeWill keeps working for a banned person. If you think a ban is wrong, email <a href="mailto:dewill.safety@gmail.com">dewill.safety@gmail.com</a>.</p>
 
 <h2>DeWill Pro purchases</h2>
 <p>The free month is counted inside the app; no card is needed. If you buy Pro, Google Play takes the payment. We never see your card or UPI details. RevenueCat, our purchase service, keeps the purchase record and a random id (not your email) so the app knows if Pro is on.</p>
@@ -72,7 +74,7 @@
   <li>App icon badge (a small number on DeWill's icon, on phones that support it). Each phone brand has its own name for this, so the app lists all of them: <code>android.permission.READ_APP_BADGE</code>, <code>com.anddoes.launcher.permission.UPDATE_COUNT</code>, <code>com.htc.launcher.permission.READ_SETTINGS</code>, <code>com.htc.launcher.permission.UPDATE_SHORTCUT</code>, <code>com.huawei.android.launcher.permission.CHANGE_BADGE</code>, <code>com.huawei.android.launcher.permission.READ_SETTINGS</code>, <code>com.huawei.android.launcher.permission.WRITE_SETTINGS</code>, <code>com.majeur.launcher.permission.UPDATE_BADGE</code>, <code>com.oppo.launcher.permission.READ_SETTINGS</code>, <code>com.oppo.launcher.permission.WRITE_SETTINGS</code>, <code>com.sec.android.provider.badge.permission.READ</code>, <code>com.sec.android.provider.badge.permission.WRITE</code>, <code>com.sonyericsson.home.permission.BROADCAST_BADGE</code>, <code>com.sonymobile.home.permission.PROVIDER_INSERT_BADGE</code>, <code>me.everything.badger.permission.BADGE_COUNT_READ</code>, <code>me.everything.badger.permission.BADGE_COUNT_WRITE</code>.</li>
 </ul>
 <h2>The website filter (optional)</h2>
-<p>If you turn on the website filter, DeWill uses Android's VPN feature on your phone only. It handles just the moment a browser or app asks where a site is; your pages, messages and app data never pass through it. Sites on your own list are blocked on the phone. Other site names are asked of Cloudflare for Families straight from your phone, the same way Private DNS works. DeWill never receives or keeps the sites you visit; the phone keeps only a count of how many were blocked today. You can turn it off any time in DeWill or in Android's VPN settings.</p>
+<p>If you turn on the website filter, DeWill uses Android's VPN feature on your phone only. It handles just the moment a browser or app asks where a site is; your pages, messages and app data never pass through it. Sites on your own list are blocked on the phone. Other site names are asked of Cloudflare for Families straight from your phone, always encrypted (over HTTPS), so your Wi-Fi owner or mobile network can't read these questions. Cloudflare can see the site names and your phone's internet address, under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>. If the encrypted connection isn't available, DeWill never asks in the open instead. DeWill never receives or keeps the sites you visit; the phone keeps only a count of how many were blocked today. You can turn it off any time in DeWill or in Android's VPN settings.</p>
 
 <p>DeWill does not use your camera, microphone, location, contacts or files. A profile photo or a Devils photo is chosen with Android's own photo picker, which gives DeWill only the one photo you pick. A profile photo never leaves your phone.</p>
 
@@ -81,15 +83,18 @@
   <li><strong>Supabase</strong>: our server and sign-in (Mumbai, India).</li>
   <li><strong>Google</strong>: Google sign-in, your Google Drive backup, and Google Play.</li>
   <li><strong>RevenueCat</strong>: purchase status for DeWill Pro.</li>
-  <li><strong>Cloudflare</strong>: only if you turn on the adult-site filter yourself.</li>
+  <li><strong>Cloudflare</strong>: only if you turn on the website filter or follow the adult-site guide yourself.</li>
 </ul>
 <p>We do not sell data, share it for advertising, or use analytics or advertising ids.</p>
 
 <h2>How long we keep it</h2>
 <ul>
   <li><strong>Account data:</strong> until you delete your account. Deleting in the app removes it at once.</li>
-  <li><strong>Devils posts and replies:</strong> until you delete them, leave the Devils, or delete your account.</li>
-  <li><strong>Reports you made or received, and blocks:</strong> deleted with your account, or when you leave the Devils.</li>
+  <li><strong>Devils posts and replies:</strong> until you delete them, leave the Devils, or delete your account. The words of a reported post stay for our moderators until the report is closed.</li>
+  <li><strong>Reports you made or received:</strong> deleted with your account once they are closed. A report that is still open stays, without your account, until a moderator closes it.</li>
+  <li><strong>Blocks:</strong> deleted with your account. People you blocked are also cleared when you leave the Devils.</li>
+  <li><strong>The scrambled code of a banned Google account:</strong> until the ban is undone, also after the account is deleted.</li>
+  <li><strong>When you posted, and wrong friend codes you typed:</strong> at most 2 days, only to keep the daily limits.</li>
   <li><strong>Moderators' log:</strong> when a moderator acts (for example removes a post), the log records the action, the reason, the time and the Devils name involved. Each entry is deleted automatically after 180 days.</li>
   <li><strong>Server logs:</strong> our server provider, Supabase, keeps technical request logs for up to 7 days.</li>
   <li><strong>Server backups:</strong> Supabase may keep daily copies of the database for up to 7 days. So for up to 7 days after you delete your account, a copy can still exist in those backups. After that it is gone.</li>
