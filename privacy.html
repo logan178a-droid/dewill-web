@@ -24,7 +24,7 @@
 <p class="updated">Last updated 30 December 2026</p>
 
 <div class="box">
-<strong>The short version.</strong> DeWill works without an account. Your check-ins, urges, slips and notes stay on your phone, and so do your habits, unless you choose to show a few habit names to one friend. Signing in with Google is optional. It is for a private backup in your own Google Drive, the community and an accountability friend. There are no ads, no analytics and no tracking. We never sell your data.
+<strong>The short version.</strong> DeWill works without an account. Your check-ins, urges, slips and notes stay on your phone, and so do your habits, unless you choose to show a few habit names to one friend. Signing in with Google is optional. It is for a private backup in your own Google Drive, the community, an accountability friend and voting for the next Blueprint. There are no ads, no analytics and no tracking. We never sell your data.
 </div>
 
 <h2>Who we are</h2>
@@ -78,7 +78,7 @@
 <p>Either of you can end it at any time. What you both shared is then erased at once. The record that you were paired, and the cheers and support notes, stay until one of you deletes their account.</p>
 
 <h2>The Devils (the community)</h2>
-<p>If you join, we keep your Devils name, your groups, your posts and replies, "strength" you give, people you block, reports you make or receive, when you joined, and any warning, break or ban. Other members (all 18 or older) can read your posts and replies in the app. Moderators can read reports. A post can have one photo: it is seen only by you and our moderators until a moderator approves it, then by members of the 18+ space. Before a photo is sent, your phone removes its location, time, phone model and other hidden details. There are no links or private messages. You can delete a post, leave the Devils, or delete your account at any time. Leaving deletes your posts, replies, photos, groups, strength given and blocks; your Devils name stays with your account, and only deleting your account removes it. Reports, and a break or a ban, also stay with your account. After you delete your account, three things can stay for safety. If something you wrote was reported, only our moderators can still read its words until they close the report, and after you delete your account there is no name with it. If you were banned, we keep a scrambled code, as explained below. If a moderator ever acted on something you posted or on your membership, the moderators' log keeps your made-up Devils name for up to 180 days, never your email or account.</p>
+<p>If you join, we keep your Devils name, your groups, your posts and replies, "strength" you give, people you block, reports you make or receive, when you joined, and any warning, break or ban. Other members (all 18 or older) can read your posts and replies in the app. Moderators can read reports. A post can have one photo: it is seen only by you and our moderators until a moderator approves it, then by members of the 18+ space. Before a photo is sent, your phone removes its location, time, phone model and other hidden details. There are no links or private messages. You can delete a post, leave the Devils, or delete your account at any time. Leaving deletes your posts, replies, photos, groups, strength given and blocks; your Devils name stays with your account, and only deleting your account removes it. Reports, and a break or a ban, also stay with your account. After you delete your account, three things from the Devils can stay longer, for safety. If something you wrote was reported, only our moderators can still read its words until they close the report, and after you delete your account there is no name with it. If you were banned, we keep a scrambled code, as explained below. If a moderator ever acted on your posts or membership, the moderators' log keeps your made-up Devils name for up to 180 days, never your email or account.</p>
 
 <p><strong>If someone is banned from the Devils:</strong> so that they can't come back by deleting their account and signing in again, our server keeps a scrambled, one-way code made from Google's number for that account and a secret that only our server has. The code holds no name, email or account id, can't be turned back into one, and is used only to recognise a banned account that joins the Devils again. It stays after the account is deleted, and is deleted if the ban is undone. The rest of DeWill keeps working for a banned person. If you think a ban is wrong, email <a href="mailto:dewill.safety@gmail.com">dewill.safety@gmail.com</a>.</p>
 
@@ -96,7 +96,7 @@
   <li><code>android.permission.VIBRATE</code>: small vibrations when you tap and for reminders.</li>
   <li><code>android.permission.WAKE_LOCK</code>: lets a reminder arrive while the phone is asleep.</li>
   <li><code>com.google.android.c2dm.permission.RECEIVE</code>: part of Android's notification system, included with the notification tools DeWill uses. DeWill does not send messages to your phone from a server.</li>
-  <li><code>android.permission.PACKAGE_USAGE_STATS</code> (usage access), <code>android.permission.SYSTEM_ALERT_WINDOW</code> (display over other apps), <code>android.permission.FOREGROUND_SERVICE</code> and <code>android.permission.FOREGROUND_SERVICE_SPECIAL_USE</code>: only if you turn on Focus guard. They let DeWill notice when you open an app you chose to limit and show a short pause. Android asks you to allow usage access and display over other apps yourself.</li>
+  <li><code>android.permission.PACKAGE_USAGE_STATS</code> (usage access), <code>android.permission.SYSTEM_ALERT_WINDOW</code> (display over other apps), <code>android.permission.FOREGROUND_SERVICE</code> and <code>android.permission.FOREGROUND_SERVICE_SPECIAL_USE</code>: only if you turn on Focus guard. Usage access is also used for "time lost", if you turn that on. They let DeWill notice when you open an app you chose to limit and show a short pause. Android asks you to allow usage access and display over other apps yourself.</li>
   <li><code>android.permission.USE_BIOMETRIC</code> and <code>android.permission.USE_FINGERPRINT</code>: only if you turn on the app lock. Your phone checks your fingerprint or screen lock; DeWill never sees it.</li>
   <li><code>android.permission.DETECT_SCREEN_CAPTURE</code>: comes with the screen-privacy tool DeWill uses to hide its screens from screenshots when the app lock is on. DeWill does not record when you take screenshots.</li>
   <li><code>android.permission.INTERNET</code>: sign-in, backup, the Devils, an accountability friend, purchases and the website filter.</li>
@@ -123,7 +123,7 @@
 
 <h2>How long we keep it</h2>
 <ul>
-  <li><strong>Account data:</strong> until you delete your account. Deleting in the app removes it at once.</li>
+  <li><strong>Account data:</strong> until you delete your account. When you delete your account, your email and Google name are removed from our database straight away. Copies in our server company's sign-in logs and backups can remain for up to 7 days.</li>
   <li><strong>What you shared with a friend:</strong> until sharing ends or you delete your account. The record that you were paired, cheers and support notes: until one of you deletes their account.</li>
   <li><strong>Devils posts and replies:</strong> until you delete them, leave the Devils, or delete your account. The words of a reported post stay for our moderators until the report is closed.</li>
   <li><strong>Reports you made or received:</strong> deleted with your account once they are closed. A report that is still open stays, without your account, until a moderator closes it.</li>
@@ -133,8 +133,7 @@
   <li><strong>Wrong friend codes you typed:</strong> only the time, never the code. It counts for one day and is erased the next time anyone enters a code, or with your account.</li>
   <li><strong>Content that harms a child:</strong> a record of it, as long as the law needs. See <a href="child-safety.html">Child safety standards</a>.</li>
   <li><strong>Moderators' log:</strong> when a moderator acts (for example removes a post), the log records the action, the reason, the time and the Devils name involved. Each entry is deleted automatically after 180 days.</li>
-  <li><strong>Server logs:</strong> our server provider, Supabase, keeps technical request logs for up to 7 days.</li>
-  <li><strong>Server backups:</strong> Supabase may keep daily copies of the database for up to 7 days. So for up to 7 days after you delete your account, a copy can still exist in those backups. After that it is gone.</li>
+  <li><strong>Server logs and backups:</strong> our server provider, Supabase, keeps technical request and sign-in logs for up to 7 days, and may keep daily copies of the database for up to 7 days. After that they are gone.</li>
 </ul>
 <p>See <a href="delete-account.html">Delete your account</a>.</p>
 
@@ -149,7 +148,7 @@
 <p>DeWill is for people 18 and over. Anyone who gives an age under 18 is stopped at the start, and our server refuses to make an account for anyone under 18. If we learn that an account belongs to someone under 18, we delete it.</p>
 
 <h2>Security</h2>
-<p>Data travels over encrypted connections (HTTPS). Backups are locked on your phone. On our server, each person can read only their own row. No system is perfectly secure, and we do not claim otherwise.</p>
+<p>Data travels over encrypted connections (HTTPS). Backups are locked on your phone. On our server, each person can read only their own account details, and what others post in the Devils or choose to share with them as a friend. No system is perfectly secure, and we do not claim otherwise.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, we update this page and its date. If what we keep changes, the app shows "What we keep" again.</p>
